@@ -161,10 +161,22 @@ h3 {
 .edu-card li {
   margin-bottom: 0.25rem;
 }
+
 .meta {
   font-size: 0.9rem;
   color: #64748b;
   margin-bottom: 0.5rem;
+}
+.card ul {
+  list-style-type: disc;
+  list-style-position: outside;
+  padding-left: 1.5rem;
+  margin-top: 0.5rem;
+  margin-bottom: 0.75rem;
+}
+
+.card ul li {
+  margin-bottom: 0.35rem;
 }
 
 .skill-tags {
@@ -276,6 +288,140 @@ button[type="submit"]:hover {
   margin-top: 0.35rem;
 }
 
+/* Campus Page: Section Nav, Timetable, Academic Calendar & Campus Life */
+.section-nav {
+  display: flex;
+  gap: 12px;
+  margin-top: 1rem;
+  margin-bottom: 1.5rem;
+  flex-wrap: wrap;
+}
+
+.section-nav a {
+  text-decoration: none;
+  background-color: #eff6ff;
+  color: #2563eb;
+  padding: 8px 16px;
+  border-radius: 6px;
+  font-weight: 600;
+  font-size: 0.9rem;
+  border: 1px solid #bfdbfe;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.section-nav a:hover {
+  background-color: #2563eb;
+  color: #ffffff;
+}
+
+.table-wrap {
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 12px;
+  font-size: 0.92rem;
+}
+
+th, td {
+  border: 1px solid #e2e8f0;
+  padding: 10px 12px;
+  text-align: left;
+  vertical-align: top;
+}
+
+th {
+  background-color: #f1f5f9;
+  color: #0f172a;
+  font-weight: 600;
+}
+
+td.day-cell {
+  vertical-align: middle;
+  background-color: #f8fafc;
+  font-weight: 700;
+  color: #0f172a;
+  white-space: nowrap;
+}
+
+/* Timetable Grid Style */
+table.timetable-grid {
+  min-width: 820px;
+  font-size: 0.78rem;
+  table-layout: fixed;
+}
+
+table.timetable-grid th {
+  text-align: center;
+  vertical-align: middle;
+  padding: 8px 4px;
+  font-size: 0.72rem;
+  white-space: nowrap;
+}
+
+table.timetable-grid td {
+  text-align: center;
+  vertical-align: middle;
+  padding: 8px 6px;
+  height: 68px;
+}
+
+table.timetable-grid td.day-cell {
+  text-align: center;
+  width: 70px;
+}
+
+.course-title {
+  display: block;
+  font-weight: 600;
+  color: #0f172a;
+  line-height: 1.25;
+  margin-bottom: 3px;
+}
+
+.course-meta {
+  display: block;
+  font-size: 0.7rem;
+  color: #475569;
+  line-height: 1.2;
+}
+
+.badge {
+  display: inline-block;
+  font-size: 0.75rem;
+  font-weight: 600;
+  padding: 2px 8px;
+  border-radius: 999px;
+  margin-bottom: 4px;
+}
+
+.badge-pink { background: #fce7f3; color: #be185d; }
+.badge-blue { background: #dbeafe; color: #1d4ed8; }
+.badge-green { background: #dcfce7; color: #15803d; }
+.badge-orange { background: #ffedd5; color: #c2410c; }
+.badge-lime { background: #ecfccb; color: #4d7c0f; }
+.badge-cyan { background: #cffafe; color: #0e7490; }
+
+.life-box {
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  padding: 18px 20px;
+}
+
+.life-box h3 {
+  margin-top: 0;
+  color: #2563eb;
+}
+
+.free-time {
+  color: #94a3b8;
+  font-style: italic;
+  font-size: 0.72rem;
+}
+
 /* Footer */
 footer {
   text-align: center;
@@ -337,4 +483,33 @@ footer {
     text-align: center;
     white-space: nowrap;
   }
+}
+
+/* Campus Activities Image Gallery */
+.activity-gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1.25rem;
+  margin-top: 1.5rem;
+}
+
+.campus-figure {
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  padding: 0.75rem;
+  text-align: center;
+}
+
+.campus-figure img {
+  width: 100%;
+  height: 210px;
+  object-fit: cover;
+  border-radius: 6px;
+}
+
+.campus-figure figcaption {
+  font-size: 0.88rem;
+  color: #64748b;
+  margin-top: 0.5rem;
 }
