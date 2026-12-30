@@ -4,11 +4,12 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Contact | Aleeya Nabila</title>
+  <link rel="icon" type="image/png" href="favicon.png?v=5">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-<header>
+  <header>
     <nav class="navbar">
       <a href="index.html" class="logo">Aleeya Nabila</a>
       <ul class="nav-links">
@@ -17,7 +18,7 @@
         <li><a href="education.html">Education</a></li>
         <li><a href="skills.html">Skills</a></li>
         <li><a href="campus.html">Campus</a></li>
-        <li><a href="contact.html" class="btn-contact">Contact</a></li>
+        <li><a href="contact.html" class="btn-contact active" aria-current="page">Contact</a></li>
       </ul>
     </nav>
   </header>
@@ -25,17 +26,17 @@
   <main>
     <div class="card">
       <h2>Contact Me</h2>
-      <p style="margin-bottom: 1.5rem;">Feel free to reach out for job opportunities, collaborations, or inquiries.</p>
+      <p class="intro-text">Feel free to reach out for job opportunities, collaborations, or inquiries.</p>
       
-      <div class="grid-2">
-        <div>
+      <div class="card-grid">
+        <article class="card">
           <h3>Direct Information</h3>
-          <p style="margin-top: 0.75rem;"><strong>Email:</strong> naleeyahawa@gmail.com</p>
+          <p class="contact-detail"><strong>Email:</strong> naleeyahawa@gmail.com</p>
           <p><strong>Phone:</strong> +60 18-919 1196</p>
           <p><strong>Location:</strong> Selangor, Malaysia</p>
-        </div>
+        </article>
 
-        <div>
+        <article class="card">
           <form action="#" method="post">
             <div class="form-group">
               <label for="name">Your Name</label>
@@ -51,7 +52,7 @@
             </div>
             <button type="submit">Send Message</button>
           </form>
-        </div>
+        </article>
       </div>
     </div>
   </main>
